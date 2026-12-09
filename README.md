@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [libimobiledevice](https://github.com/libimobiledevice) project's [libirecovery](https://github.com/libimobiledevice/libirecovery). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original LGPL-2.1 license (COPYING) is kept unchanged.
+
 # libirecovery
 
 *The libirecovery library allows communication with iBoot/iBSS of iOS devices
